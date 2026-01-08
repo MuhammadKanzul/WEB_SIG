@@ -1,0 +1,23 @@
+# Ignore uploads
+uploads/*
+!uploads/.gitkeep
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Environment
+.env
+.env.local
+
+# Cache
+*.cache
